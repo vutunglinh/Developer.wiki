@@ -1,4 +1,4 @@
-Tutorial set up IntelliJ IDEA with Android SDK include C++:\n
+Tutorial set up IntelliJ IDEA with Android SDK include C++:
 Download IntelliJ IDEA Community version from website: https://www.jetbrains.com/idea/download/#section=windows
 Set up IDE one by one normally.
 Open IDE and open according the following link: Settings>Appearance&Behavior>System Settings>Android SDK. Select Android Location.
